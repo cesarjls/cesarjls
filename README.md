@@ -9,7 +9,7 @@ Me interesa transformar datos en decisiones claras a través del análisis estad
 * SQL avanzado (PostgreSQL), AWS, optimización determinista y diseño y aplicación de agentes inteligentes.
 
 ## Proyectos destacados
-* **[Portafolio Invierno 2026–2027](https://github.com/cesarjls/Invierno-2026-2027)** — Proyectos semanales y finales de analítica, SQL, Excel, optimización y ML.
+* **[Portafolio Invierno 2026–2027](https://github.com/cesarjls/Invierno-2026-2027)** — Proyectos semanales de anaisis de datos, SQL, Excel, optimización y ML.
 
 ## Contacto
 * **Correo:** cesarjls.120607@gmail.com
